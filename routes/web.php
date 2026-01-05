@@ -1,15 +1,10 @@
 <?php
 
+use App\Http\Controllers\PageController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-});
+Route::get('/dashboard', [PageController::class, 'dashboard']);
 
-Route::get('/form', function () {
-    return view('form');
-});
+Route::get('/form', [PageController::class, 'form']);
 
-Route::get('/table', function () {
-    return view('table');
-});
+Route::get('/table', [PageController::class, 'table']);
